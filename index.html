@@ -1,0 +1,774 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Electro Power - Soluções e serviços em elétrica, segurança eletrônica e climatização. Qualidade, garantia e orçamento grátis.">
+    <meta name="theme-color" content="#1A2B6D">
+
+    <title>Electro Power | Soluções & Serviços</title>
+
+    <style>
+        :root {
+            --azul: #1A2B6D;
+            --azul-escuro: #101B47;
+            --vermelho: #B33A2B;
+            --laranja: #F5821F;
+            --amarelo: #FFC20E;
+            --branco: #FFFFFF;
+            --cinza: #F4F6FA;
+            --texto: #30394D;
+            --verde: #168B45;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--texto);
+            background: var(--branco);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(1160px, 90%);
+            margin: auto;
+        }
+
+        /* CABEÇALHO */
+
+        header {
+            background: var(--branco);
+            box-shadow: 0 3px 15px #00000012;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            min-height: 86px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .brand img {
+            display: block;
+            width: 225px;
+            max-height: 75px;
+            object-fit: contain;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--azul);
+            font-size: 14px;
+            font-weight: 700;
+            transition: .2s;
+        }
+
+        nav a:hover {
+            color: var(--laranja);
+        }
+
+        .nav-cta {
+            background: var(--laranja);
+            color: var(--branco);
+            padding: 12px 18px;
+            border-radius: 7px;
+        }
+
+        .nav-cta:hover {
+            background: var(--vermelho);
+            color: var(--branco);
+        }
+
+        /* BANNER */
+
+        .hero {
+            background: var(--azul-escuro);
+            overflow: hidden;
+        }
+
+        .hero img {
+            width: 100%;
+            height: auto;
+            max-height: 520px;
+            display: block;
+            object-fit: contain;
+        }
+
+        /* APRESENTAÇÃO */
+
+        .intro {
+            padding: 65px 0 35px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            color: var(--laranja);
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .intro h1 {
+            color: var(--azul);
+            font-size: clamp(27px, 4vw, 39px);
+            margin: 10px 0;
+        }
+
+        .intro p {
+            max-width: 720px;
+            margin: auto;
+            color: #667085;
+            font-size: 16px;
+        }
+
+        /* SERVIÇOS */
+
+        .services {
+            padding: 45px 0 75px;
+            background: var(--cinza);
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 38px;
+        }
+
+        .section-heading h2 {
+            color: var(--azul);
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .section-heading p {
+            color: #667085;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 23px;
+        }
+
+        .service-card {
+            background: var(--branco);
+            border-radius: 13px;
+            padding: 30px 25px;
+            border: 1px solid #E1E5EF;
+            border-bottom: 5px solid var(--laranja);
+            box-shadow: 0 7px 20px #1725540A;
+            transition: transform .25s, box-shadow .25s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px #17255416;
+        }
+
+        .service-card h3 {
+            color: var(--azul);
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .service-card ul {
+            list-style: none;
+        }
+
+        .service-card li {
+            position: relative;
+            padding-left: 22px;
+            margin-bottom: 11px;
+            font-size: 14px;
+            color: #525B6D;
+        }
+
+        .service-card li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--laranja);
+            font-weight: 900;
+        }
+
+        /* DIFERENCIAIS */
+
+        .benefits {
+            padding: 70px 0;
+            background: var(--azul);
+            color: var(--branco);
+        }
+
+        .benefits .section-heading h2,
+        .benefits .section-heading p {
+            color: var(--branco);
+        }
+
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .benefit {
+            text-align: center;
+            padding: 20px 12px;
+            border-right: 1px solid #FFFFFF35;
+        }
+
+        .benefit:last-child {
+            border-right: none;
+        }
+
+        .benefit span {
+            font-size: 32px;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .benefit h3 {
+            color: var(--amarelo);
+            font-size: 16px;
+            margin-bottom: 7px;
+        }
+
+        .benefit p {
+            font-size: 13px;
+            color: #E4E8F5;
+        }
+
+        /* SOBRE */
+
+        .about {
+            padding: 75px 0;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: var(--azul);
+            font-size: 30px;
+            margin: 10px 0 15px;
+        }
+
+        .about p {
+            max-width: 780px;
+            margin: auto;
+            color: #667085;
+        }
+
+        /* CONTATO */
+
+        .contact {
+            padding: 70px 0;
+            background: var(--cinza);
+        }
+
+        .contact-box {
+            background: var(--branco);
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 8px 25px #0000000D;
+        }
+
+        .contact-box h2 {
+            color: var(--azul);
+            font-size: 30px;
+            margin: 10px 0;
+        }
+
+        .contact-box > p {
+            color: #667085;
+        }
+
+        .contact-details {
+            margin: 28px auto;
+            line-height: 2.2;
+        }
+
+        .contact-details strong {
+            color: var(--azul);
+        }
+
+        .contact-details a {
+            color: var(--azul);
+            overflow-wrap: anywhere;
+        }
+
+        .contact-details a:hover {
+            color: var(--laranja);
+        }
+
+        /* BOTÕES */
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            color: var(--branco);
+            padding: 14px 22px;
+            border-radius: 8px;
+            font-weight: 800;
+            transition: .2s;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+            filter: brightness(.92);
+        }
+
+        .button-whatsapp {
+            background: var(--verde);
+        }
+
+        .button-email {
+            background: var(--azul);
+        }
+
+        .small-note {
+            display: block;
+            font-size: 12px;
+            color: #7A8495;
+            margin-top: 15px;
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            background: var(--azul-escuro);
+            color: var(--branco);
+            padding: 35px 0 20px;
+            text-align: center;
+        }
+
+        footer img {
+            width: 190px;
+            max-height: 75px;
+            object-fit: contain;
+            background: var(--branco);
+            border-radius: 8px;
+            padding: 5px;
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: #E1E6F5;
+        }
+
+        footer strong {
+            color: var(--amarelo);
+        }
+
+        .copyright {
+            border-top: 1px solid #FFFFFF25;
+            margin-top: 22px;
+            padding-top: 18px;
+            font-size: 12px;
+            color: #C4CBE0;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 900px) {
+            .navbar {
+                flex-direction: column;
+                padding: 15px 0;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .benefit-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .benefit:nth-child(2) {
+                border-right: none;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .brand img {
+                width: 190px;
+            }
+
+            nav {
+                gap: 12px;
+                justify-content: center;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            .nav-cta {
+                padding: 9px 12px;
+            }
+
+            .hero img {
+                width: 100%;
+                height: auto;
+            }
+
+            .intro {
+                padding: 45px 0 25px;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .benefit-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .benefit {
+                border-right: none;
+                border-bottom: 1px solid #FFFFFF35;
+            }
+
+            .contact-box {
+                padding: 28px 18px;
+            }
+
+            .contact-box h2 {
+                font-size: 25px;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+            }
+
+            .button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="container navbar">
+
+            <a href="#inicio" class="brand">
+                <img
+                    src="LOGO.jpg"
+                    alt="Electro Power - Soluções e Serviços">
+            </a>
+
+            <nav aria-label="Menu principal">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#contato">Contato</a>
+
+                <a
+                    class="nav-cta"
+                    href="https://wa.me/55996295427?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Solicitar orçamento
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="hero" id="inicio">
+            <img
+                src="BANER.jpg"
+                alt="Electro Power - Soluções e serviços em elétrica, segurança eletrônica e climatização"
+            >
+        </section>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="intro">
+            <div class="container">
+
+                <span class="eyebrow">Soluções & Serviços</span>
+
+                <h1>Instalação e manutenção com qualidade e confiança</h1>
+
+                <p>
+                    Trabalhamos com tudo que envolve elétrica, segurança
+                    eletrônica e climatização, oferecendo qualidade,
+                    garantia e preço justo. Atendimento residencial,
+                    comercial e industrial.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section class="services" id="servicos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Nossos serviços</h2>
+                    <p>Conheça nossas soluções para sua casa ou empresa.</p>
+                </div>
+
+                <div class="service-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon">🔌</div>
+
+                        <h3>Elétrica</h3>
+
+                        <ul>
+                            <li>Elétrica predial, residencial e industrial</li>
+                            <li>Instalação de quadros de distribuição e disjuntores</li>
+                            <li>Tomadas, interruptores e iluminação</li>
+                            <li>Chuveiros, ventiladores, lustres e luminárias</li>
+                            <li>Manutenção preventiva e corretiva</li>
+                            <li>Identificação e correção de curtos-circuitos</li>
+                            <li>Aterramento e proteção contra surtos</li>
+                            <li>Projetos e adequação de instalações</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">📹</div>
+
+                        <h3>Segurança Eletrônica</h3>
+
+                        <ul>
+                            <li>Câmeras CFTV: instalação e manutenção</li>
+                            <li>Configuração e acesso remoto pelo celular</li>
+                            <li>Alarmes residenciais e comerciais</li>
+                            <li>Cerca elétrica</li>
+                            <li>Portão eletrônico</li>
+                            <li>Trava eletrônica</li>
+                            <li>Interfone e vídeo porteiro</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">❄️</div>
+
+                        <h3>Climatização</h3>
+
+                        <ul>
+                            <li>Instalação de Split e ar-condicionado</li>
+                            <li>Manutenção, limpeza e higienização</li>
+                            <li>Carga de gás e troca de peças</li>
+                            <li>Reparos em equipamentos</li>
+                            <li>Instalação de ar-condicionado de janela</li>
+                            <li>Instalação de Split Inverter</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- DIFERENCIAIS -->
+        <section class="benefits" id="diferenciais">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Por que escolher a Electro Power?</h2>
+                    <p>Compromisso com qualidade, segurança e atendimento.</p>
+                </div>
+
+                <div class="benefit-grid">
+
+                    <div class="benefit">
+                        <span>⚡</span>
+                        <h3>Agilidade</h3>
+                        <p>Serviço rápido e com garantia.</p>
+                    </div>
+
+                    <div class="benefit">
+                        <span>🛠️</span>
+                        <h3>Confiança</h3>
+                        <p>Profissional qualificado e de confiança.</p>
+                    </div>
+
+                    <div class="benefit">
+                        <span>🏢</span>
+                        <h3>Atendimento</h3>
+                        <p>Residências, comércios, prédios e indústrias.</p>
+                    </div>
+
+                    <div class="benefit">
+                        <span>💰</span>
+                        <h3>Orçamento grátis</h3>
+                        <p>Sem compromisso para você consultar.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="about">
+            <div class="container">
+
+                <span class="eyebrow">Electro Power</span>
+
+                <h2>Sua segurança e seu conforto em boas mãos!</h2>
+
+                <p>
+                    Nosso objetivo é oferecer soluções para instalações
+                    elétricas, segurança eletrônica e climatização,
+                    buscando atender cada cliente com responsabilidade,
+                    qualidade e atenção às suas necessidades.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contact" id="contato">
+            <div class="container">
+
+                <div class="contact-box">
+
+                    <span class="eyebrow">Fale conosco</span>
+
+                    <h2>Solicite seu orçamento grátis</h2>
+
+                    <p>
+                        Entre em contato com Antonio Carlos.
+                        Estamos prontos para atender você!
+                    </p>
+
+                    <div class="contact-details">
+
+                        <p>
+                            <strong>Responsável:</strong>
+                            Antonio Carlos
+                        </p>
+
+                        <p>
+                            <strong>WhatsApp 1:</strong>
+                            <a
+                                href="https://wa.me/55996295427"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                (99) 9629-5427
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>WhatsApp 2:</strong>
+                            <a
+                                href="https://wa.me/55991671629"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                (99) 9167-1629
+                            </a>
+                        </p>
+
+    <p>
+    <strong>E-mail:</strong>
+    <a
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=barrosdosantos@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        barrosdosantos@gmail.com
+    </a>
+</p>
+                    
+                        <p>
+                            <strong>CNPJ:</strong>
+                            30.158.534/0001-01
+                        </p>
+
+                    </div>
+              
+                    </span>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container">
+
+            <p>
+                <strong>Electro Power - Soluções & Serviços</strong>
+            </p>
+
+            <p>
+                Sua segurança e seu conforto em boas mãos!
+            </p>
+
+            <div class="copyright">
+    <p>
+        © 2026 <strong>Electro Power</strong>.
+        Todos os direitos reservados.
+    </p>
+
+    <a
+        href="https://nicolaszborgesz-coder.github.io/Portfolio/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="footer-credit"
+    >
+        <span class="credit-label">Site desenvolvido por</span>
+        <strong>Nicolas Borges</strong>
+        <span class="credit-icon">↗</span>
+    </a>
+</div>
+
+
+        </div>
+    </footer>
+
+</body>
+</html>
